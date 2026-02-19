@@ -1,5 +1,5 @@
 # Calculator-In-C
-Calculator in C but cooler cause we made it
+Calculator in C but cooler cause we made it.
 
 Project No: 9
 Members:
